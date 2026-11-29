@@ -1,8 +1,11 @@
 evento,stato,ticker,mondo,tag,giorno0,car,soglia,rumore,beta,sigma,materiale,settore,tipo,bench
+AAPL|2026-11-29,waiting,AAPL,General,,2026-11-29,,,,,,,Information Technology,stock,S&P 500
+GS|2026-11-29,waiting,GS,General,,2026-11-29,,,,,,,Financials,stock,S&P 500
 AAPL|2026-11-28,waiting,AAPL,General,,2026-11-28,,,,,,,Information Technology,stock,S&P 500
 AMD|2026-11-28,waiting,AMD,ESG,E,2026-11-28,,,,,,False,Information Technology,stock,S&P 500
 AMZN|2026-11-28,waiting,AMZN,ESG,G,2026-11-28,,,,,,True,Consumer Discretionary,stock,S&P 500
 AVGO|2026-11-28,waiting,AVGO,General,,2026-11-28,,,,,,,Information Technology,stock,S&P 500
+BAC|2026-11-28,waiting,BAC,General,,2026-11-28,,,,,,,Financials,stock,S&P 500
 CAT|2026-11-28,waiting,CAT,General,,2026-11-28,,,,,,,Industrials,stock,S&P 500
 CSCO|2026-11-28,waiting,CSCO,General,,2026-11-28,,,,,,,Information Technology,stock,S&P 500
 C|2026-11-28,waiting,C,General,,2026-11-28,,,,,,,Financials,stock,S&P 500
