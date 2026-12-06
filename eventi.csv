@@ -1,10 +1,14 @@
 evento,stato,ticker,mondo,tag,giorno0,car,soglia,rumore,beta,sigma,materiale,settore,tipo,bench
+AAPL|2026-12-06,waiting,AAPL,General,,2026-12-06,,,,,,,Information Technology,stock,S&P 500
 BAC|2026-12-06,waiting,BAC,General,,2026-12-06,,,,,,,Financials,stock,S&P 500
+BRK-B|2026-12-06,waiting,BRK-B,General,,2026-12-06,,,,,,,Financials,stock,S&P 500
 GS|2026-12-06,waiting,GS,General,,2026-12-06,,,,,,,Financials,stock,S&P 500
 META|2026-12-06,waiting,META,General,,2026-12-06,,,,,,,Communication Services,stock,S&P 500
 MSFT|2026-12-06,waiting,MSFT,General,,2026-12-06,,,,,,,Information Technology,stock,S&P 500
+MS|2026-12-06,waiting,MS,General,,2026-12-06,,,,,,,Financials,stock,S&P 500
+MU|2026-12-06,waiting,MU,General,,2026-12-06,,,,,,,Information Technology,stock,S&P 500
 NVDA|2026-12-06,waiting,NVDA,General,,2026-12-06,,,,,,,Information Technology,stock,S&P 500
-PSX|2026-12-06,waiting,PSX,General,,2026-12-06,,,,,,,Energy,stock,S&P 500
+PSX|2026-12-06,waiting,PSX,ESG,E,2026-12-06,,,,,,True,Energy,stock,S&P 500
 TSLA|2026-12-06,waiting,TSLA,ESG,G,2026-12-06,,,,,,True,Consumer Discretionary,stock,S&P 500
 AAPL|2026-12-05,waiting,AAPL,ESG,G,2026-12-05,,,,,,True,Information Technology,stock,S&P 500
 AMAT|2026-12-05,waiting,AMAT,General,,2026-12-05,,,,,,,Information Technology,stock,S&P 500
