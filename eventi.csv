@@ -1,15 +1,30 @@
 evento,stato,ticker,mondo,tag,giorno0,car,soglia,rumore,beta,sigma,materiale,settore,tipo,bench
 AAPL|2026-12-09,waiting,AAPL,General,,2026-12-09,,,,,,,Information Technology,stock,S&P 500
-AMAT|2026-12-09,waiting,AMAT,General,,2026-12-09,,,,,,,Information Technology,stock,S&P 500
+AMAT|2026-12-09,waiting,AMAT,ESG,S,2026-12-09,,,,,,True,Information Technology,stock,S&P 500
 AMZN|2026-12-09,waiting,AMZN,General,,2026-12-09,,,,,,,Consumer Discretionary,stock,S&P 500
 AVGO|2026-12-09,waiting,AVGO,General,,2026-12-09,,,,,,,Information Technology,stock,S&P 500
+AXP|2026-12-09,waiting,AXP,ESG,G,2026-12-09,,,,,,True,Financials,stock,S&P 500
+BA|2026-12-09,waiting,BA,General,,2026-12-09,,,,,,,Industrials,stock,S&P 500
+BRK-B|2026-12-09,waiting,BRK-B,General,,2026-12-09,,,,,,,Financials,stock,S&P 500
+CMCSA|2026-12-09,waiting,CMCSA,General,,2026-12-09,,,,,,,Communication Services,stock,S&P 500
+CSCO|2026-12-09,waiting,CSCO,General,,2026-12-09,,,,,,,Information Technology,stock,S&P 500
+CVX|2026-12-09,waiting,CVX,ESG,E,2026-12-09,,,,,,True,Energy,stock,S&P 500
+C|2026-12-09,waiting,C,General,,2026-12-09,,,,,,,Financials,stock,S&P 500
+DE|2026-12-09,waiting,DE,General,,2026-12-09,,,,,,,Industrials,stock,S&P 500
 DIS|2026-12-09,waiting,DIS,General,,2026-12-09,,,,,,,Communication Services,stock,S&P 500
+ETN|2026-12-09,waiting,ETN,General,,2026-12-09,,,,,,,Industrials,stock,S&P 500
 GEV|2026-12-09,waiting,GEV,ESG,E,2026-12-09,,,,,,True,Industrials,stock,S&P 500
 INTC|2026-12-09,waiting,INTC,General,,2026-12-09,,,,,,,Information Technology,stock,S&P 500
 KMI|2026-12-09,waiting,KMI,ESG,E,2026-12-09,,,,,,True,Energy,stock,S&P 500
+MA|2026-12-09,waiting,MA,General,,2026-12-09,,,,,,,Financials,stock,S&P 500
+META|2026-12-09,waiting,META,ESG,E,2026-12-09,,,,,,False,Communication Services,stock,S&P 500
 MSFT|2026-12-09,waiting,MSFT,General,,2026-12-09,,,,,,,Information Technology,stock,S&P 500
+MS|2026-12-09,waiting,MS,General,,2026-12-09,,,,,,,Financials,stock,S&P 500
 MU|2026-12-09,waiting,MU,General,,2026-12-09,,,,,,,Information Technology,stock,S&P 500
+NFLX|2026-12-09,waiting,NFLX,ESG,E,2026-12-09,,,,,,False,Communication Services,stock,S&P 500
+RTX|2026-12-09,waiting,RTX,General,,2026-12-09,,,,,,,Industrials,stock,S&P 500
 TSLA|2026-12-09,waiting,TSLA,General,,2026-12-09,,,,,,,Consumer Discretionary,stock,S&P 500
+VLO|2026-12-09,waiting,VLO,ESG,E,2026-12-09,,,,,,True,Energy,stock,S&P 500
 WFC|2026-12-09,waiting,WFC,General,,2026-12-09,,,,,,,Financials,stock,S&P 500
 AAPL|2026-12-08,consolidating,AAPL,General,,2026-12-08,,,,,,,Information Technology,stock,S&P 500
 AMAT|2026-12-08,consolidating,AMAT,General,,2026-12-08,,,,,,,Information Technology,stock,S&P 500
