@@ -1,4 +1,32 @@
 evento,stato,ticker,mondo,tag,giorno0,car,soglia,rumore,beta,sigma,materiale,settore,tipo,bench
+AMAT|2026-12-11,waiting,AMAT,General,,2026-12-11,,,,,,,Information Technology,stock,S&P 500
+AMD|2026-12-11,waiting,AMD,General,,2026-12-11,,,,,,,Information Technology,stock,S&P 500
+AVGO|2026-12-11,waiting,AVGO,General,,2026-12-11,,,,,,,Information Technology,stock,S&P 500
+AXP|2026-12-11,waiting,AXP,General,,2026-12-11,,,,,,,Financials,stock,S&P 500
+BAC|2026-12-11,waiting,BAC,General,,2026-12-11,,,,,,,Financials,stock,S&P 500
+BA|2026-12-11,waiting,BA,General,,2026-12-11,,,,,,,Industrials,stock,S&P 500
+BRK-B|2026-12-11,waiting,BRK-B,General,,2026-12-11,,,,,,,Financials,stock,S&P 500
+CAT|2026-12-11,waiting,CAT,General,,2026-12-11,,,,,,,Industrials,stock,S&P 500
+COP|2026-12-11,waiting,COP,General,,2026-12-11,,,,,,,Energy,stock,S&P 500
+CVX|2026-12-11,waiting,CVX,General,,2026-12-11,,,,,,,Energy,stock,S&P 500
+C|2026-12-11,waiting,C,General,,2026-12-11,,,,,,,Financials,stock,S&P 500
+GEV|2026-12-11,waiting,GEV,General,,2026-12-11,,,,,,,Industrials,stock,S&P 500
+GE|2026-12-11,waiting,GE,General,,2026-12-11,,,,,,,Industrials,stock,S&P 500
+GS|2026-12-11,waiting,GS,General,,2026-12-11,,,,,,,Financials,stock,S&P 500
+INTC|2026-12-11,waiting,INTC,ESG,S,2026-12-11,,,,,,True,Information Technology,stock,S&P 500
+JPM|2026-12-11,waiting,JPM,General,,2026-12-11,,,,,,,Financials,stock,S&P 500
+LRCX|2026-12-11,waiting,LRCX,General,,2026-12-11,,,,,,,Information Technology,stock,S&P 500
+META|2026-12-11,waiting,META,General,,2026-12-11,,,,,,,Communication Services,stock,S&P 500
+MSFT|2026-12-11,waiting,MSFT,General,,2026-12-11,,,,,,,Information Technology,stock,S&P 500
+MS|2026-12-11,waiting,MS,General,,2026-12-11,,,,,,,Financials,stock,S&P 500
+NVDA|2026-12-11,waiting,NVDA,General,,2026-12-11,,,,,,,Information Technology,stock,S&P 500
+PSX|2026-12-11,waiting,PSX,General,,2026-12-11,,,,,,,Energy,stock,S&P 500
+RTX|2026-12-11,waiting,RTX,General,,2026-12-11,,,,,,,Industrials,stock,S&P 500
+SLB|2026-12-11,waiting,SLB,General,,2026-12-11,,,,,,,Energy,stock,S&P 500
+TSLA|2026-12-11,waiting,TSLA,ESG,G,2026-12-11,,,,,,True,Consumer Discretionary,stock,S&P 500
+UBER|2026-12-11,waiting,UBER,General,,2026-12-11,,,,,,,Industrials,stock,S&P 500
+VRT|2026-12-11,waiting,VRT,General,,2026-12-11,,,,,,,Industrials,stock,S&P 500
+XOM|2026-12-11,waiting,XOM,General,,2026-12-11,,,,,,,Energy,stock,S&P 500
 AAPL|2026-12-10,consolidating,AAPL,General,,2026-12-10,,,,,,,Information Technology,stock,S&P 500
 AMAT|2026-12-10,consolidating,AMAT,General,,2026-12-10,,,,,,,Information Technology,stock,S&P 500
 AMD|2026-12-10,consolidating,AMD,General,,2026-12-10,,,,,,,Information Technology,stock,S&P 500
@@ -33,6 +61,7 @@ NVDA|2026-12-10,consolidating,NVDA,ESG,EG,2026-12-10,,,,,,True,Information Techn
 PSX|2026-12-10,consolidating,PSX,General,,2026-12-10,,,,,,,Energy,stock,S&P 500
 RTX|2026-12-10,consolidating,RTX,General,,2026-12-10,,,,,,,Industrials,stock,S&P 500
 SLB|2026-12-10,consolidating,SLB,General,,2026-12-10,,,,,,,Energy,stock,S&P 500
+TMUS|2026-12-10,consolidating,TMUS,General,,2026-12-10,,,,,,,Communication Services,stock,S&P 500
 TSLA|2026-12-10,consolidating,TSLA,ESG,E,2026-12-10,,,,,,False,Consumer Discretionary,stock,S&P 500
 TTWO|2026-12-10,consolidating,TTWO,General,,2026-12-10,,,,,,,Communication Services,stock,S&P 500
 UBER|2026-12-10,consolidating,UBER,General,,2026-12-10,,,,,,,Industrials,stock,S&P 500
