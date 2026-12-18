@@ -1,4 +1,21 @@
 evento,stato,ticker,mondo,tag,giorno0,car,soglia,rumore,beta,sigma,materiale,settore,tipo,bench
+AAPL|2026-12-19,waiting,AAPL,General,,2026-12-19,,,,,,,Information Technology,stock,S&P 500
+AMAT|2026-12-19,waiting,AMAT,General,,2026-12-19,,,,,,,Information Technology,stock,S&P 500
+AMD|2026-12-19,waiting,AMD,ESG,E,2026-12-19,,,,,,False,Information Technology,stock,S&P 500
+AVGO|2026-12-19,waiting,AVGO,ESG,E,2026-12-19,,,,,,False,Information Technology,stock,S&P 500
+CSCO|2026-12-19,waiting,CSCO,General,,2026-12-19,,,,,,,Information Technology,stock,S&P 500
+C|2026-12-19,waiting,C,ESG,S,2026-12-19,,,,,,False,Financials,stock,S&P 500
+GS|2026-12-19,waiting,GS,General,,2026-12-19,,,,,,,Financials,stock,S&P 500
+INTC|2026-12-19,waiting,INTC,General,,2026-12-19,,,,,,,Information Technology,stock,S&P 500
+KMI|2026-12-19,waiting,KMI,General,,2026-12-19,,,,,,,Energy,stock,S&P 500
+LRCX|2026-12-19,waiting,LRCX,General,,2026-12-19,,,,,,,Information Technology,stock,S&P 500
+MA|2026-12-19,waiting,MA,General,,2026-12-19,,,,,,,Financials,stock,S&P 500
+MSFT|2026-12-19,waiting,MSFT,General,,2026-12-19,,,,,,,Information Technology,stock,S&P 500
+NVDA|2026-12-19,waiting,NVDA,General,,2026-12-19,,,,,,,Information Technology,stock,S&P 500
+TSLA|2026-12-19,waiting,TSLA,ESG,S,2026-12-19,,,,,,True,Consumer Discretionary,stock,S&P 500
+UBER|2026-12-19,waiting,UBER,General,,2026-12-19,,,,,,,Industrials,stock,S&P 500
+V|2026-12-19,waiting,V,General,,2026-12-19,,,,,,,Financials,stock,S&P 500
+WFC|2026-12-19,waiting,WFC,General,,2026-12-19,,,,,,,Financials,stock,S&P 500
 AAPL|2026-12-18,consolidating,AAPL,General,,2026-12-18,,,,,,,Information Technology,stock,S&P 500
 AMAT|2026-12-18,consolidating,AMAT,General,,2026-12-18,,,,,,,Information Technology,stock,S&P 500
 AMD|2026-12-18,consolidating,AMD,General,,2026-12-18,,,,,,,Information Technology,stock,S&P 500
@@ -29,16 +46,17 @@ MPC|2026-12-18,consolidating,MPC,General,,2026-12-18,,,,,,,Energy,stock,S&P 500
 MSFT|2026-12-18,consolidating,MSFT,General,,2026-12-18,,,,,,,Information Technology,stock,S&P 500
 MS|2026-12-18,consolidating,MS,ESG,E,2026-12-18,,,,,,False,Financials,stock,S&P 500
 NFLX|2026-12-18,consolidating,NFLX,General,,2026-12-18,,,,,,,Communication Services,stock,S&P 500
-NVDA|2026-12-18,consolidating,NVDA,General,,2026-12-18,,,,,,,Information Technology,stock,S&P 500
+NVDA|2026-12-18,consolidating,NVDA,ESG,G,2026-12-18,,,,,,True,Information Technology,stock,S&P 500
 PSX|2026-12-18,consolidating,PSX,General,,2026-12-18,,,,,,,Energy,stock,S&P 500
 RTX|2026-12-18,consolidating,RTX,General,,2026-12-18,,,,,,,Industrials,stock,S&P 500
 SLB|2026-12-18,consolidating,SLB,General,,2026-12-18,,,,,,,Energy,stock,S&P 500
 TMUS|2026-12-18,consolidating,TMUS,General,,2026-12-18,,,,,,,Communication Services,stock,S&P 500
 TSLA|2026-12-18,consolidating,TSLA,ESG,E,2026-12-18,,,,,,False,Consumer Discretionary,stock,S&P 500
 UBER|2026-12-18,consolidating,UBER,General,,2026-12-18,,,,,,,Industrials,stock,S&P 500
+UNP|2026-12-18,consolidating,UNP,ESG,S,2026-12-18,,,,,,True,Industrials,stock,S&P 500
 VRT|2026-12-18,consolidating,VRT,General,,2026-12-18,,,,,,,Industrials,stock,S&P 500
 V|2026-12-18,consolidating,V,General,,2026-12-18,,,,,,,Financials,stock,S&P 500
-WFC|2026-12-18,consolidating,WFC,General,,2026-12-18,,,,,,,Financials,stock,S&P 500
+WFC|2026-12-18,consolidating,WFC,ESG,S,2026-12-18,,,,,,False,Financials,stock,S&P 500
 XOM|2026-12-18,consolidating,XOM,ESG,G,2026-12-18,,,,,,True,Energy,stock,S&P 500
 AAPL|2026-12-17,consolidating,AAPL,General,,2026-12-17,,,,,,,Information Technology,stock,S&P 500
 AMAT|2026-12-17,consolidating,AMAT,General,,2026-12-17,,,,,,,Information Technology,stock,S&P 500
