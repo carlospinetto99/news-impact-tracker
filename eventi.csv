@@ -2,7 +2,10 @@ evento,stato,ticker,mondo,tag,giorno0,car,soglia,rumore,beta,sigma,materiale,set
 AAPL|2026-12-19,waiting,AAPL,General,,2026-12-19,,,,,,,Information Technology,stock,S&P 500
 AMAT|2026-12-19,waiting,AMAT,General,,2026-12-19,,,,,,,Information Technology,stock,S&P 500
 AMD|2026-12-19,waiting,AMD,ESG,E,2026-12-19,,,,,,False,Information Technology,stock,S&P 500
+AMZN|2026-12-19,waiting,AMZN,General,,2026-12-19,,,,,,,Consumer Discretionary,stock,S&P 500
 AVGO|2026-12-19,waiting,AVGO,ESG,E,2026-12-19,,,,,,False,Information Technology,stock,S&P 500
+BAC|2026-12-19,waiting,BAC,General,,2026-12-19,,,,,,,Financials,stock,S&P 500
+CAT|2026-12-19,waiting,CAT,General,,2026-12-19,,,,,,,Industrials,stock,S&P 500
 CSCO|2026-12-19,waiting,CSCO,General,,2026-12-19,,,,,,,Information Technology,stock,S&P 500
 C|2026-12-19,waiting,C,ESG,S,2026-12-19,,,,,,False,Financials,stock,S&P 500
 DIS|2026-12-19,waiting,DIS,General,,2026-12-19,,,,,,,Communication Services,stock,S&P 500
@@ -18,7 +21,8 @@ MSFT|2026-12-19,waiting,MSFT,General,,2026-12-19,,,,,,,Information Technology,st
 MS|2026-12-19,waiting,MS,General,,2026-12-19,,,,,,,Financials,stock,S&P 500
 MU|2026-12-19,waiting,MU,General,,2026-12-19,,,,,,,Information Technology,stock,S&P 500
 NVDA|2026-12-19,waiting,NVDA,General,,2026-12-19,,,,,,,Information Technology,stock,S&P 500
-TSLA|2026-12-19,waiting,TSLA,ESG,S,2026-12-19,,,,,,True,Consumer Discretionary,stock,S&P 500
+RTX|2026-12-19,waiting,RTX,General,,2026-12-19,,,,,,,Industrials,stock,S&P 500
+TSLA|2026-12-19,waiting,TSLA,ESG,ES,2026-12-19,,,,,,True,Consumer Discretionary,stock,S&P 500
 UBER|2026-12-19,waiting,UBER,General,,2026-12-19,,,,,,,Industrials,stock,S&P 500
 V|2026-12-19,waiting,V,General,,2026-12-19,,,,,,,Financials,stock,S&P 500
 WFC|2026-12-19,waiting,WFC,General,,2026-12-19,,,,,,,Financials,stock,S&P 500
