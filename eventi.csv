@@ -1,8 +1,12 @@
 evento,stato,ticker,mondo,tag,giorno0,car,soglia,rumore,beta,sigma,materiale,settore,tipo,bench
+AMD|2026-12-20,waiting,AMD,General,,2026-12-20,,,,,,,Information Technology,stock,S&P 500
 AMZN|2026-12-20,waiting,AMZN,General,,2026-12-20,,,,,,,Consumer Discretionary,stock,S&P 500
 AVGO|2026-12-20,waiting,AVGO,General,,2026-12-20,,,,,,,Information Technology,stock,S&P 500
 BAC|2026-12-20,waiting,BAC,General,,2026-12-20,,,,,,,Financials,stock,S&P 500
 BA|2026-12-20,waiting,BA,General,,2026-12-20,,,,,,,Industrials,stock,S&P 500
+CVX|2026-12-20,waiting,CVX,ESG,E,2026-12-20,,,,,,True,Energy,stock,S&P 500
+META|2026-12-20,waiting,META,ESG,E,2026-12-20,,,,,,False,Communication Services,stock,S&P 500
+MSFT|2026-12-20,waiting,MSFT,ESG,E,2026-12-20,,,,,,False,Information Technology,stock,S&P 500
 MU|2026-12-20,waiting,MU,General,,2026-12-20,,,,,,,Information Technology,stock,S&P 500
 NVDA|2026-12-20,waiting,NVDA,General,,2026-12-20,,,,,,,Information Technology,stock,S&P 500
 TSLA|2026-12-20,waiting,TSLA,General,,2026-12-20,,,,,,,Consumer Discretionary,stock,S&P 500
