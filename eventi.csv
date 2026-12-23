@@ -1,33 +1,43 @@
 evento,stato,ticker,mondo,tag,giorno0,car,soglia,rumore,beta,sigma,materiale,settore,tipo,bench
-AAPL|2026-12-23,waiting,AAPL,General,,2026-12-23,,,,,,,Information Technology,stock,S&P 500
-AMAT|2026-12-23,waiting,AMAT,General,,2026-12-23,,,,,,,Information Technology,stock,S&P 500
-AMD|2026-12-23,waiting,AMD,General,,2026-12-23,,,,,,,Information Technology,stock,S&P 500
-AMZN|2026-12-23,waiting,AMZN,ESG,,2026-12-23,,,,,,,Consumer Discretionary,stock,S&P 500
-AVGO|2026-12-23,waiting,AVGO,General,,2026-12-23,,,,,,,Information Technology,stock,S&P 500
-AXP|2026-12-23,waiting,AXP,General,,2026-12-23,,,,,,,Financials,stock,S&P 500
-BAC|2026-12-23,waiting,BAC,General,,2026-12-23,,,,,,,Financials,stock,S&P 500
-BA|2026-12-23,waiting,BA,General,,2026-12-23,,,,,,,Industrials,stock,S&P 500
-CAT|2026-12-23,waiting,CAT,General,,2026-12-23,,,,,,,Industrials,stock,S&P 500
-CMCSA|2026-12-23,waiting,CMCSA,General,,2026-12-23,,,,,,,Communication Services,stock,S&P 500
-CVX|2026-12-23,waiting,CVX,General,,2026-12-23,,,,,,,Energy,stock,S&P 500
-DIS|2026-12-23,waiting,DIS,General,,2026-12-23,,,,,,,Communication Services,stock,S&P 500
-ETN|2026-12-23,waiting,ETN,General,,2026-12-23,,,,,,,Industrials,stock,S&P 500
-INTC|2026-12-23,waiting,INTC,General,,2026-12-23,,,,,,,Information Technology,stock,S&P 500
-LRCX|2026-12-23,waiting,LRCX,General,,2026-12-23,,,,,,,Information Technology,stock,S&P 500
-MA|2026-12-23,waiting,MA,General,,2026-12-23,,,,,,,Financials,stock,S&P 500
-META|2026-12-23,waiting,META,General,,2026-12-23,,,,,,,Communication Services,stock,S&P 500
-MPC|2026-12-23,waiting,MPC,General,,2026-12-23,,,,,,,Energy,stock,S&P 500
-MSFT|2026-12-23,waiting,MSFT,General,,2026-12-23,,,,,,,Information Technology,stock,S&P 500
-MS|2026-12-23,waiting,MS,General,,2026-12-23,,,,,,,Financials,stock,S&P 500
-MU|2026-12-23,waiting,MU,General,,2026-12-23,,,,,,,Information Technology,stock,S&P 500
-NVDA|2026-12-23,waiting,NVDA,ESG,E,2026-12-23,,,,,,False,Information Technology,stock,S&P 500
-SLB|2026-12-23,waiting,SLB,General,,2026-12-23,,,,,,,Energy,stock,S&P 500
-TSLA|2026-12-23,waiting,TSLA,ESG,E,2026-12-23,,,,,,False,Consumer Discretionary,stock,S&P 500
-TTWO|2026-12-23,waiting,TTWO,General,,2026-12-23,,,,,,,Communication Services,stock,S&P 500
-UBER|2026-12-23,waiting,UBER,General,,2026-12-23,,,,,,,Industrials,stock,S&P 500
-VLO|2026-12-23,waiting,VLO,ESG,E,2026-12-23,,,,,,True,Energy,stock,S&P 500
-VRT|2026-12-23,waiting,VRT,General,,2026-12-23,,,,,,,Industrials,stock,S&P 500
-V|2026-12-23,waiting,V,General,,2026-12-23,,,,,,,Financials,stock,S&P 500
+AAPL|2026-12-23,consolidating,AAPL,General,,2026-12-23,,,,,,,Information Technology,stock,S&P 500
+ACN|2026-12-23,consolidating,ACN,ESG,E,2026-12-23,,,,,,False,Information Technology,stock,S&P 500
+AMAT|2026-12-23,consolidating,AMAT,General,,2026-12-23,,,,,,,Information Technology,stock,S&P 500
+AMD|2026-12-23,consolidating,AMD,General,,2026-12-23,,,,,,,Information Technology,stock,S&P 500
+AMZN|2026-12-23,consolidating,AMZN,ESG,G,2026-12-23,,,,,,True,Consumer Discretionary,stock,S&P 500
+AVGO|2026-12-23,consolidating,AVGO,General,,2026-12-23,,,,,,,Information Technology,stock,S&P 500
+AXP|2026-12-23,consolidating,AXP,General,,2026-12-23,,,,,,,Financials,stock,S&P 500
+BAC|2026-12-23,consolidating,BAC,ESG,E,2026-12-23,,,,,,False,Financials,stock,S&P 500
+BA|2026-12-23,consolidating,BA,General,,2026-12-23,,,,,,,Industrials,stock,S&P 500
+CAT|2026-12-23,consolidating,CAT,General,,2026-12-23,,,,,,,Industrials,stock,S&P 500
+CMCSA|2026-12-23,consolidating,CMCSA,General,,2026-12-23,,,,,,,Communication Services,stock,S&P 500
+CSCO|2026-12-23,consolidating,CSCO,General,,2026-12-23,,,,,,,Information Technology,stock,S&P 500
+CVX|2026-12-23,consolidating,CVX,ESG,E,2026-12-23,,,,,,True,Energy,stock,S&P 500
+C|2026-12-23,consolidating,C,General,,2026-12-23,,,,,,,Financials,stock,S&P 500
+DE|2026-12-23,consolidating,DE,General,,2026-12-23,,,,,,,Industrials,stock,S&P 500
+DIS|2026-12-23,consolidating,DIS,General,,2026-12-23,,,,,,,Communication Services,stock,S&P 500
+ETN|2026-12-23,consolidating,ETN,General,,2026-12-23,,,,,,,Industrials,stock,S&P 500
+GE|2026-12-23,consolidating,GE,ESG,E,2026-12-23,,,,,,True,Industrials,stock,S&P 500
+GS|2026-12-23,consolidating,GS,General,,2026-12-23,,,,,,,Financials,stock,S&P 500
+INTC|2026-12-23,consolidating,INTC,ESG,E,2026-12-23,,,,,,False,Information Technology,stock,S&P 500
+JPM|2026-12-23,consolidating,JPM,General,,2026-12-23,,,,,,,Financials,stock,S&P 500
+LRCX|2026-12-23,consolidating,LRCX,General,,2026-12-23,,,,,,,Information Technology,stock,S&P 500
+MA|2026-12-23,consolidating,MA,General,,2026-12-23,,,,,,,Financials,stock,S&P 500
+META|2026-12-23,consolidating,META,General,,2026-12-23,,,,,,,Communication Services,stock,S&P 500
+MPC|2026-12-23,consolidating,MPC,General,,2026-12-23,,,,,,,Energy,stock,S&P 500
+MSFT|2026-12-23,consolidating,MSFT,General,,2026-12-23,,,,,,,Information Technology,stock,S&P 500
+MS|2026-12-23,consolidating,MS,General,,2026-12-23,,,,,,,Financials,stock,S&P 500
+MU|2026-12-23,consolidating,MU,General,,2026-12-23,,,,,,,Information Technology,stock,S&P 500
+NFLX|2026-12-23,consolidating,NFLX,General,,2026-12-23,,,,,,,Communication Services,stock,S&P 500
+NVDA|2026-12-23,consolidating,NVDA,ESG,E,2026-12-23,,,,,,False,Information Technology,stock,S&P 500
+SLB|2026-12-23,consolidating,SLB,General,,2026-12-23,,,,,,,Energy,stock,S&P 500
+TSLA|2026-12-23,consolidating,TSLA,ESG,E,2026-12-23,,,,,,False,Consumer Discretionary,stock,S&P 500
+TTWO|2026-12-23,consolidating,TTWO,General,,2026-12-23,,,,,,,Communication Services,stock,S&P 500
+UBER|2026-12-23,consolidating,UBER,General,,2026-12-23,,,,,,,Industrials,stock,S&P 500
+VLO|2026-12-23,consolidating,VLO,ESG,E,2026-12-23,,,,,,True,Energy,stock,S&P 500
+VRT|2026-12-23,consolidating,VRT,General,,2026-12-23,,,,,,,Industrials,stock,S&P 500
+V|2026-12-23,consolidating,V,General,,2026-12-23,,,,,,,Financials,stock,S&P 500
+WFC|2026-12-23,consolidating,WFC,General,,2026-12-23,,,,,,,Financials,stock,S&P 500
+XOM|2026-12-23,consolidating,XOM,ESG,E,2026-12-23,,,,,,True,Energy,stock,S&P 500
 AAPL|2026-12-22,consolidating,AAPL,General,,2026-12-22,,,,,,,Information Technology,stock,S&P 500
 AMAT|2026-12-22,consolidating,AMAT,General,,2026-12-22,,,,,,,Information Technology,stock,S&P 500
 AMD|2026-12-22,consolidating,AMD,ESG,G,2026-12-22,,,,,,True,Information Technology,stock,S&P 500
@@ -161,48 +171,48 @@ TSLA|2026-12-19,consolidating,TSLA,ESG,ES,2026-12-19,,,,,,True,Consumer Discreti
 UBER|2026-12-19,consolidating,UBER,General,,2026-12-19,,,,,,,Industrials,stock,S&P 500
 V|2026-12-19,consolidating,V,General,,2026-12-19,,,,,,,Financials,stock,S&P 500
 WFC|2026-12-19,consolidating,WFC,General,,2026-12-19,,,,,,,Financials,stock,S&P 500
-AAPL|2026-12-18,consolidating,AAPL,General,,2026-12-18,,,,,,,Information Technology,stock,S&P 500
-AMAT|2026-12-18,consolidating,AMAT,General,,2026-12-18,,,,,,,Information Technology,stock,S&P 500
-AMD|2026-12-18,consolidating,AMD,General,,2026-12-18,,,,,,,Information Technology,stock,S&P 500
-AMZN|2026-12-18,consolidating,AMZN,ESG,G,2026-12-18,,,,,,True,Consumer Discretionary,stock,S&P 500
-AVGO|2026-12-18,consolidating,AVGO,General,,2026-12-18,,,,,,,Information Technology,stock,S&P 500
-AXP|2026-12-18,consolidating,AXP,General,,2026-12-18,,,,,,,Financials,stock,S&P 500
-BAC|2026-12-18,consolidating,BAC,General,,2026-12-18,,,,,,,Financials,stock,S&P 500
-BA|2026-12-18,consolidating,BA,General,,2026-12-18,,,,,,,Industrials,stock,S&P 500
-BRK-B|2026-12-18,consolidating,BRK-B,General,,2026-12-18,,,,,,,Financials,stock,S&P 500
-CMCSA|2026-12-18,consolidating,CMCSA,General,,2026-12-18,,,,,,,Communication Services,stock,S&P 500
-COP|2026-12-18,consolidating,COP,General,,2026-12-18,,,,,,,Energy,stock,S&P 500
-CSCO|2026-12-18,consolidating,CSCO,General,,2026-12-18,,,,,,,Information Technology,stock,S&P 500
-CVX|2026-12-18,consolidating,CVX,ESG,E,2026-12-18,,,,,,True,Energy,stock,S&P 500
-C|2026-12-18,consolidating,C,General,,2026-12-18,,,,,,,Financials,stock,S&P 500
-DIS|2026-12-18,consolidating,DIS,General,,2026-12-18,,,,,,,Communication Services,stock,S&P 500
-ETN|2026-12-18,consolidating,ETN,General,,2026-12-18,,,,,,,Industrials,stock,S&P 500
-GEV|2026-12-18,consolidating,GEV,General,,2026-12-18,,,,,,,Industrials,stock,S&P 500
-GE|2026-12-18,consolidating,GE,General,,2026-12-18,,,,,,,Industrials,stock,S&P 500
-GOOG|2026-12-18,consolidating,GOOG,General,,2026-12-18,,,,,,,Communication Services,stock,S&P 500
-GS|2026-12-18,consolidating,GS,ESG,E,2026-12-18,,,,,,False,Financials,stock,S&P 500
-INTC|2026-12-18,consolidating,INTC,General,,2026-12-18,,,,,,,Information Technology,stock,S&P 500
-JPM|2026-12-18,consolidating,JPM,ESG,G,2026-12-18,,,,,,True,Financials,stock,S&P 500
-KMI|2026-12-18,consolidating,KMI,General,,2026-12-18,,,,,,,Energy,stock,S&P 500
-LRCX|2026-12-18,consolidating,LRCX,General,,2026-12-18,,,,,,,Information Technology,stock,S&P 500
-MA|2026-12-18,consolidating,MA,General,,2026-12-18,,,,,,,Financials,stock,S&P 500
-META|2026-12-18,consolidating,META,General,,2026-12-18,,,,,,,Communication Services,stock,S&P 500
-MPC|2026-12-18,consolidating,MPC,General,,2026-12-18,,,,,,,Energy,stock,S&P 500
-MSFT|2026-12-18,consolidating,MSFT,General,,2026-12-18,,,,,,,Information Technology,stock,S&P 500
-MS|2026-12-18,consolidating,MS,ESG,E,2026-12-18,,,,,,False,Financials,stock,S&P 500
-NFLX|2026-12-18,consolidating,NFLX,General,,2026-12-18,,,,,,,Communication Services,stock,S&P 500
-NVDA|2026-12-18,consolidating,NVDA,ESG,G,2026-12-18,,,,,,True,Information Technology,stock,S&P 500
-PSX|2026-12-18,consolidating,PSX,General,,2026-12-18,,,,,,,Energy,stock,S&P 500
-RTX|2026-12-18,consolidating,RTX,General,,2026-12-18,,,,,,,Industrials,stock,S&P 500
-SLB|2026-12-18,consolidating,SLB,General,,2026-12-18,,,,,,,Energy,stock,S&P 500
-TMUS|2026-12-18,consolidating,TMUS,General,,2026-12-18,,,,,,,Communication Services,stock,S&P 500
-TSLA|2026-12-18,consolidating,TSLA,ESG,E,2026-12-18,,,,,,False,Consumer Discretionary,stock,S&P 500
-UBER|2026-12-18,consolidating,UBER,General,,2026-12-18,,,,,,,Industrials,stock,S&P 500
-UNP|2026-12-18,consolidating,UNP,ESG,S,2026-12-18,,,,,,True,Industrials,stock,S&P 500
-VRT|2026-12-18,consolidating,VRT,General,,2026-12-18,,,,,,,Industrials,stock,S&P 500
-V|2026-12-18,consolidating,V,General,,2026-12-18,,,,,,,Financials,stock,S&P 500
-WFC|2026-12-18,consolidating,WFC,ESG,S,2026-12-18,,,,,,False,Financials,stock,S&P 500
-XOM|2026-12-18,consolidating,XOM,ESG,G,2026-12-18,,,,,,True,Energy,stock,S&P 500
+AAPL|2026-12-18,closed,AAPL,General,,2026-12-18,1.15,8.04,True,0.56,1.83,,Information Technology,stock,S&P 500
+AMAT|2026-12-18,closed,AMAT,General,,2026-12-18,-16.98,16.87,False,2.88,3.85,,Information Technology,stock,S&P 500
+AMD|2026-12-18,closed,AMD,General,,2026-12-18,-13.27,15.96,True,3.57,3.64,,Information Technology,stock,S&P 500
+AMZN|2026-12-18,closed,AMZN,ESG,G,2026-12-18,1.11,8.81,True,1.35,2.01,True,Consumer Discretionary,stock,S&P 500
+AVGO|2026-12-18,closed,AVGO,General,,2026-12-18,-0.3,11.04,True,1.91,2.52,,Information Technology,stock,S&P 500
+AXP|2026-12-18,closed,AXP,General,,2026-12-18,1.98,5.96,True,0.52,1.36,,Financials,stock,S&P 500
+BAC|2026-12-18,closed,BAC,General,,2026-12-18,1.72,5.47,True,0.62,1.25,,Financials,stock,S&P 500
+BA|2026-12-18,closed,BA,General,,2026-12-18,2.85,9.12,True,0.94,2.08,,Industrials,stock,S&P 500
+BRK-B|2026-12-18,closed,BRK-B,General,,2026-12-18,4.25,3.97,False,0.11,0.91,,Financials,stock,S&P 500
+CMCSA|2026-12-18,closed,CMCSA,General,,2026-12-18,5.31,8.9,True,0.01,2.03,,Communication Services,stock,S&P 500
+COP|2026-12-18,closed,COP,General,,2026-12-18,12.01,7.64,False,-0.77,1.74,,Energy,stock,S&P 500
+CSCO|2026-12-18,closed,CSCO,General,,2026-12-18,3.17,9.19,True,1.24,2.1,,Information Technology,stock,S&P 500
+CVX|2026-12-18,closed,CVX,ESG,E,2026-12-18,10.07,6.33,False,-0.56,1.44,True,Energy,stock,S&P 500
+C|2026-12-18,closed,C,General,,2026-12-18,-0.47,6.21,True,1.11,1.42,,Financials,stock,S&P 500
+DIS|2026-12-18,closed,DIS,General,,2026-12-18,3.53,6.8,True,0.37,1.55,,Communication Services,stock,S&P 500
+ETN|2026-12-18,closed,ETN,General,,2026-12-18,-4.51,11.59,True,1.94,2.64,,Industrials,stock,S&P 500
+GEV|2026-12-18,closed,GEV,General,,2026-12-18,-5.55,14.41,True,2.04,3.29,,Industrials,stock,S&P 500
+GE|2026-12-18,closed,GE,General,,2026-12-18,3.69,7.38,True,1.06,1.68,,Industrials,stock,S&P 500
+GOOG|2026-12-18,closed,GOOG,General,,2026-12-18,2.17,8.82,True,1.4,2.01,,Communication Services,stock,S&P 500
+GS|2026-12-18,closed,GS,ESG,E,2026-12-18,-5.0,7.0,True,1.52,1.6,False,Financials,stock,S&P 500
+INTC|2026-12-18,closed,INTC,General,,2026-12-18,-9.18,19.45,True,3.11,4.44,,Information Technology,stock,S&P 500
+JPM|2026-12-18,closed,JPM,ESG,G,2026-12-18,1.97,5.14,True,0.68,1.17,True,Financials,stock,S&P 500
+KMI|2026-12-18,closed,KMI,General,,2026-12-18,7.69,6.29,False,0.02,1.43,,Energy,stock,S&P 500
+LRCX|2026-12-18,closed,LRCX,General,,2026-12-18,-20.38,17.51,False,3.38,4.0,,Information Technology,stock,S&P 500
+MA|2026-12-18,closed,MA,General,,2026-12-18,2.57,5.92,True,0.17,1.35,,Financials,stock,S&P 500
+META|2026-12-18,closed,META,General,,2026-12-18,-1.03,11.54,True,1.51,2.63,,Communication Services,stock,S&P 500
+MPC|2026-12-18,closed,MPC,General,,2026-12-18,6.94,11.06,True,-0.19,2.52,,Energy,stock,S&P 500
+MSFT|2026-12-18,closed,MSFT,General,,2026-12-18,1.35,9.31,True,1.04,2.12,,Information Technology,stock,S&P 500
+MS|2026-12-18,closed,MS,ESG,E,2026-12-18,-2.82,6.27,True,1.33,1.43,False,Financials,stock,S&P 500
+NFLX|2026-12-18,closed,NFLX,General,,2026-12-18,6.27,9.96,True,0.52,2.27,,Communication Services,stock,S&P 500
+NVDA|2026-12-18,closed,NVDA,ESG,G,2026-12-18,-0.43,11.21,True,2.37,2.56,True,Information Technology,stock,S&P 500
+PSX|2026-12-18,closed,PSX,General,,2026-12-18,6.63,9.2,True,-0.26,2.1,,Energy,stock,S&P 500
+RTX|2026-12-18,closed,RTX,General,,2026-12-18,4.94,6.8,True,0.02,1.55,,Industrials,stock,S&P 500
+SLB|2026-12-18,closed,SLB,General,,2026-12-18,7.98,9.55,True,0.41,2.18,,Energy,stock,S&P 500
+TMUS|2026-12-18,closed,TMUS,General,,2026-12-18,9.08,10.16,True,0.1,2.32,,Communication Services,stock,S&P 500
+TSLA|2026-12-18,closed,TSLA,ESG,E,2026-12-18,-6.89,11.34,True,2.6,2.59,False,Consumer Discretionary,stock,S&P 500
+UBER|2026-12-18,closed,UBER,General,,2026-12-18,1.0,9.48,True,0.72,2.16,,Industrials,stock,S&P 500
+UNP|2026-12-18,closed,UNP,ESG,S,2026-12-18,3.26,5.94,True,0.1,1.35,True,Industrials,stock,S&P 500
+VRT|2026-12-18,closed,VRT,General,,2026-12-18,-15.02,18.32,True,3.26,4.18,,Industrials,stock,S&P 500
+V|2026-12-18,closed,V,General,,2026-12-18,2.96,5.61,True,0.19,1.28,,Financials,stock,S&P 500
+WFC|2026-12-18,closed,WFC,ESG,S,2026-12-18,3.66,5.96,True,0.57,1.36,False,Financials,stock,S&P 500
+XOM|2026-12-18,closed,XOM,ESG,G,2026-12-18,10.08,6.77,False,-0.51,1.55,True,Energy,stock,S&P 500
 AAPL|2026-12-17,closed,AAPL,General,,2026-12-17,0.77,8.04,True,0.56,1.84,,Information Technology,stock,S&P 500
 AMAT|2026-12-17,closed,AMAT,General,,2026-12-17,-11.83,16.77,True,2.88,3.83,,Information Technology,stock,S&P 500
 AMD|2026-12-17,closed,AMD,General,,2026-12-17,-6.71,15.8,True,3.57,3.6,,Information Technology,stock,S&P 500
