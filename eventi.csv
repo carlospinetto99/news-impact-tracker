@@ -1,4 +1,25 @@
 evento,stato,ticker,mondo,tag,giorno0,car,soglia,rumore,beta,sigma,materiale,settore,tipo,bench
+AAPL|2026-12-25,waiting,AAPL,General,,2026-12-25,,,,,,,Information Technology,stock,S&P 500
+AMAT|2026-12-25,waiting,AMAT,General,,2026-12-25,,,,,,,Information Technology,stock,S&P 500
+AMD|2026-12-25,waiting,AMD,General,,2026-12-25,,,,,,,Information Technology,stock,S&P 500
+AMZN|2026-12-25,waiting,AMZN,General,,2026-12-25,,,,,,,Consumer Discretionary,stock,S&P 500
+AVGO|2026-12-25,waiting,AVGO,ESG,E,2026-12-25,,,,,,False,Information Technology,stock,S&P 500
+AXP|2026-12-25,waiting,AXP,General,,2026-12-25,,,,,,,Financials,stock,S&P 500
+BRK-B|2026-12-25,waiting,BRK-B,General,,2026-12-25,,,,,,,Financials,stock,S&P 500
+CAT|2026-12-25,waiting,CAT,General,,2026-12-25,,,,,,,Industrials,stock,S&P 500
+CSCO|2026-12-25,waiting,CSCO,General,,2026-12-25,,,,,,,Information Technology,stock,S&P 500
+CVX|2026-12-25,waiting,CVX,ESG,E,2026-12-25,,,,,,True,Energy,stock,S&P 500
+GOOGL|2026-12-25,waiting,GOOGL,General,,2026-12-25,,,,,,,Communication Services,stock,S&P 500
+GOOG|2026-12-25,waiting,GOOG,General,,2026-12-25,,,,,,,Communication Services,stock,S&P 500
+GS|2026-12-25,waiting,GS,General,,2026-12-25,,,,,,,Financials,stock,S&P 500
+LRCX|2026-12-25,waiting,LRCX,General,,2026-12-25,,,,,,,Information Technology,stock,S&P 500
+MA|2026-12-25,waiting,MA,General,,2026-12-25,,,,,,,Financials,stock,S&P 500
+MPC|2026-12-25,waiting,MPC,ESG,E,2026-12-25,,,,,,True,Energy,stock,S&P 500
+MSFT|2026-12-25,waiting,MSFT,General,,2026-12-25,,,,,,,Information Technology,stock,S&P 500
+SLB|2026-12-25,waiting,SLB,General,,2026-12-25,,,,,,,Energy,stock,S&P 500
+TSLA|2026-12-25,waiting,TSLA,General,,2026-12-25,,,,,,,Consumer Discretionary,stock,S&P 500
+UBER|2026-12-25,waiting,UBER,General,,2026-12-25,,,,,,,Industrials,stock,S&P 500
+WFC|2026-12-25,waiting,WFC,General,,2026-12-25,,,,,,,Financials,stock,S&P 500
 AAPL|2026-12-24,consolidating,AAPL,General,,2026-12-24,,,,,,,Information Technology,stock,S&P 500
 AMAT|2026-12-24,consolidating,AMAT,General,,2026-12-24,,,,,,,Information Technology,stock,S&P 500
 AMD|2026-12-24,consolidating,AMD,General,,2026-12-24,,,,,,,Information Technology,stock,S&P 500
