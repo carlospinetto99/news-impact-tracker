@@ -1,8 +1,14 @@
 evento,stato,ticker,mondo,tag,giorno0,car,soglia,rumore,beta,sigma,materiale,settore,tipo,bench
+AMD|2026-12-28,waiting,AMD,General,,2026-12-28,,,,,,,Information Technology,stock,S&P 500
+AMZN|2026-12-28,waiting,AMZN,General,,2026-12-28,,,,,,,Consumer Discretionary,stock,S&P 500
 BAC|2026-12-28,waiting,BAC,General,,2026-12-28,,,,,,,Financials,stock,S&P 500
+CVX|2026-12-28,waiting,CVX,ESG,E,2026-12-28,,,,,,True,Energy,stock,S&P 500
+GOOGL|2026-12-28,waiting,GOOGL,General,,2026-12-28,,,,,,,Communication Services,stock,S&P 500
+INTC|2026-12-28,waiting,INTC,ESG,E,2026-12-28,,,,,,False,Information Technology,stock,S&P 500
 META|2026-12-28,waiting,META,General,,2026-12-28,,,,,,,Communication Services,stock,S&P 500
 MSFT|2026-12-28,waiting,MSFT,ESG,E,2026-12-28,,,,,,False,Information Technology,stock,S&P 500
 NVDA|2026-12-28,waiting,NVDA,General,,2026-12-28,,,,,,,Information Technology,stock,S&P 500
+TSLA|2026-12-28,waiting,TSLA,General,,2026-12-28,,,,,,,Consumer Discretionary,stock,S&P 500
 UBER|2026-12-28,waiting,UBER,General,,2026-12-28,,,,,,,Industrials,stock,S&P 500
 AAPL|2026-12-27,waiting,AAPL,General,,2026-12-27,,,,,,,Information Technology,stock,S&P 500
 AMAT|2026-12-27,waiting,AMAT,General,,2026-12-27,,,,,,,Information Technology,stock,S&P 500
