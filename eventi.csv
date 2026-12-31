@@ -1,4 +1,26 @@
 evento,stato,ticker,mondo,tag,giorno0,car,soglia,rumore,beta,sigma,materiale,settore,tipo,bench
+AAPL|2026-12-31,waiting,AAPL,General,,2026-12-31,,,,,,,Information Technology,stock,S&P 500
+AMZN|2026-12-31,waiting,AMZN,General,,2026-12-31,,,,,,,Consumer Discretionary,stock,S&P 500
+AVGO|2026-12-31,waiting,AVGO,General,,2026-12-31,,,,,,,Information Technology,stock,S&P 500
+AXP|2026-12-31,waiting,AXP,General,,2026-12-31,,,,,,,Financials,stock,S&P 500
+CAT|2026-12-31,waiting,CAT,General,,2026-12-31,,,,,,,Industrials,stock,S&P 500
+CSCO|2026-12-31,waiting,CSCO,General,,2026-12-31,,,,,,,Information Technology,stock,S&P 500
+CVX|2026-12-31,waiting,CVX,ESG,E,2026-12-31,,,,,,True,Energy,stock,S&P 500
+DE|2026-12-31,waiting,DE,General,,2026-12-31,,,,,,,Industrials,stock,S&P 500
+ETN|2026-12-31,waiting,ETN,ESG,E,2026-12-31,,,,,,True,Industrials,stock,S&P 500
+GE|2026-12-31,waiting,GE,ESG,E,2026-12-31,,,,,,True,Industrials,stock,S&P 500
+GS|2026-12-31,waiting,GS,General,,2026-12-31,,,,,,,Financials,stock,S&P 500
+INTC|2026-12-31,waiting,INTC,General,,2026-12-31,,,,,,,Information Technology,stock,S&P 500
+LRCX|2026-12-31,waiting,LRCX,General,,2026-12-31,,,,,,,Information Technology,stock,S&P 500
+MA|2026-12-31,waiting,MA,General,,2026-12-31,,,,,,,Financials,stock,S&P 500
+MSFT|2026-12-31,waiting,MSFT,ESG,G,2026-12-31,,,,,,True,Information Technology,stock,S&P 500
+MS|2026-12-31,waiting,MS,General,,2026-12-31,,,,,,,Financials,stock,S&P 500
+NFLX|2026-12-31,waiting,NFLX,General,,2026-12-31,,,,,,,Communication Services,stock,S&P 500
+NVDA|2026-12-31,waiting,NVDA,General,,2026-12-31,,,,,,,Information Technology,stock,S&P 500
+SLB|2026-12-31,waiting,SLB,General,,2026-12-31,,,,,,,Energy,stock,S&P 500
+TSLA|2026-12-31,waiting,TSLA,General,,2026-12-31,,,,,,,Consumer Discretionary,stock,S&P 500
+TTWO|2026-12-31,waiting,TTWO,General,,2026-12-31,,,,,,,Communication Services,stock,S&P 500
+UBER|2026-12-31,waiting,UBER,General,,2026-12-31,,,,,,,Industrials,stock,S&P 500
 AAPL|2026-12-30,consolidating,AAPL,General,,2026-12-30,,,,,,,Information Technology,stock,S&P 500
 AMAT|2026-12-30,consolidating,AMAT,General,,2026-12-30,,,,,,,Information Technology,stock,S&P 500
 AMD|2026-12-30,consolidating,AMD,General,,2026-12-30,,,,,,,Information Technology,stock,S&P 500
@@ -22,7 +44,7 @@ GS|2026-12-30,consolidating,GS,General,,2026-12-30,,,,,,,Financials,stock,S&P 50
 INTC|2026-12-30,consolidating,INTC,General,,2026-12-30,,,,,,,Information Technology,stock,S&P 500
 KMI|2026-12-30,consolidating,KMI,General,,2026-12-30,,,,,,,Energy,stock,S&P 500
 LRCX|2026-12-30,consolidating,LRCX,General,,2026-12-30,,,,,,,Information Technology,stock,S&P 500
-MA|2026-12-30,consolidating,MA,General,,2026-12-30,,,,,,,Financials,stock,S&P 500
+MA|2026-12-30,consolidating,MA,ESG,E,2026-12-30,,,,,,False,Financials,stock,S&P 500
 META|2026-12-30,consolidating,META,General,,2026-12-30,,,,,,,Communication Services,stock,S&P 500
 MSFT|2026-12-30,consolidating,MSFT,General,,2026-12-30,,,,,,,Information Technology,stock,S&P 500
 MS|2026-12-30,consolidating,MS,General,,2026-12-30,,,,,,,Financials,stock,S&P 500
