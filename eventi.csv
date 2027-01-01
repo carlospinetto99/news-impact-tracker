@@ -1,4 +1,23 @@
 evento,stato,ticker,mondo,tag,giorno0,car,soglia,rumore,beta,sigma,materiale,settore,tipo,bench
+AAPL|2027-01-01,waiting,AAPL,General,,2027-01-01,,,,,,,Information Technology,stock,S&P 500
+AMD|2027-01-01,waiting,AMD,General,,2027-01-01,,,,,,,Information Technology,stock,S&P 500
+AMZN|2027-01-01,waiting,AMZN,General,,2027-01-01,,,,,,,Consumer Discretionary,stock,S&P 500
+AVGO|2027-01-01,waiting,AVGO,General,,2027-01-01,,,,,,,Information Technology,stock,S&P 500
+BA|2027-01-01,waiting,BA,General,,2027-01-01,,,,,,,Industrials,stock,S&P 500
+CVX|2027-01-01,waiting,CVX,General,,2027-01-01,,,,,,,Energy,stock,S&P 500
+DIS|2027-01-01,waiting,DIS,General,,2027-01-01,,,,,,,Communication Services,stock,S&P 500
+ETN|2027-01-01,waiting,ETN,General,,2027-01-01,,,,,,,Industrials,stock,S&P 500
+GEV|2027-01-01,waiting,GEV,General,,2027-01-01,,,,,,,Industrials,stock,S&P 500
+GE|2027-01-01,waiting,GE,General,,2027-01-01,,,,,,,Industrials,stock,S&P 500
+GS|2027-01-01,waiting,GS,General,,2027-01-01,,,,,,,Financials,stock,S&P 500
+INTC|2027-01-01,waiting,INTC,General,,2027-01-01,,,,,,,Information Technology,stock,S&P 500
+MA|2027-01-01,waiting,MA,General,,2027-01-01,,,,,,,Financials,stock,S&P 500
+META|2027-01-01,waiting,META,General,,2027-01-01,,,,,,,Communication Services,stock,S&P 500
+MSFT|2027-01-01,waiting,MSFT,General,,2027-01-01,,,,,,,Information Technology,stock,S&P 500
+TSLA|2027-01-01,waiting,TSLA,General,,2027-01-01,,,,,,,Consumer Discretionary,stock,S&P 500
+V|2027-01-01,waiting,V,General,,2027-01-01,,,,,,,Financials,stock,S&P 500
+WFC|2027-01-01,waiting,WFC,General,,2027-01-01,,,,,,,Financials,stock,S&P 500
+XOM|2027-01-01,waiting,XOM,General,,2027-01-01,,,,,,,Energy,stock,S&P 500
 AAPL|2026-12-31,consolidating,AAPL,General,,2026-12-31,,,,,,,Information Technology,stock,S&P 500
 AMAT|2026-12-31,consolidating,AMAT,General,,2026-12-31,,,,,,,Information Technology,stock,S&P 500
 AMD|2026-12-31,consolidating,AMD,General,,2026-12-31,,,,,,,Information Technology,stock,S&P 500
