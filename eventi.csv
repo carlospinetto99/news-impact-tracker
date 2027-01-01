@@ -1,4 +1,6 @@
 evento,stato,ticker,mondo,tag,giorno0,car,soglia,rumore,beta,sigma,materiale,settore,tipo,bench
+AAPL|2027-01-02,waiting,AAPL,General,,2027-01-02,,,,,,,Information Technology,stock,S&P 500
+META|2027-01-02,waiting,META,General,,2027-01-02,,,,,,,Communication Services,stock,S&P 500
 AAPL|2027-01-01,waiting,AAPL,General,,2027-01-01,,,,,,,Information Technology,stock,S&P 500
 AMD|2027-01-01,waiting,AMD,General,,2027-01-01,,,,,,,Information Technology,stock,S&P 500
 AMZN|2027-01-01,waiting,AMZN,General,,2027-01-01,,,,,,,Consumer Discretionary,stock,S&P 500
@@ -6,24 +8,31 @@ AVGO|2027-01-01,waiting,AVGO,General,,2027-01-01,,,,,,,Information Technology,st
 AXP|2027-01-01,waiting,AXP,General,,2027-01-01,,,,,,,Financials,stock,S&P 500
 BA|2027-01-01,waiting,BA,General,,2027-01-01,,,,,,,Industrials,stock,S&P 500
 BRK-B|2027-01-01,waiting,BRK-B,General,,2027-01-01,,,,,,,Financials,stock,S&P 500
-CVX|2027-01-01,waiting,CVX,General,,2027-01-01,,,,,,,Energy,stock,S&P 500
+CAT|2027-01-01,waiting,CAT,General,,2027-01-01,,,,,,,Industrials,stock,S&P 500
+CVX|2027-01-01,waiting,CVX,ESG,E,2027-01-01,,,,,,True,Energy,stock,S&P 500
 DIS|2027-01-01,waiting,DIS,General,,2027-01-01,,,,,,,Communication Services,stock,S&P 500
 ETN|2027-01-01,waiting,ETN,General,,2027-01-01,,,,,,,Industrials,stock,S&P 500
 GEV|2027-01-01,waiting,GEV,General,,2027-01-01,,,,,,,Industrials,stock,S&P 500
 GE|2027-01-01,waiting,GE,General,,2027-01-01,,,,,,,Industrials,stock,S&P 500
+GOOGL|2027-01-01,waiting,GOOGL,General,,2027-01-01,,,,,,,Communication Services,stock,S&P 500
 GS|2027-01-01,waiting,GS,General,,2027-01-01,,,,,,,Financials,stock,S&P 500
 INTC|2027-01-01,waiting,INTC,General,,2027-01-01,,,,,,,Information Technology,stock,S&P 500
+KMI|2027-01-01,waiting,KMI,General,,2027-01-01,,,,,,,Energy,stock,S&P 500
 MA|2027-01-01,waiting,MA,General,,2027-01-01,,,,,,,Financials,stock,S&P 500
 META|2027-01-01,waiting,META,General,,2027-01-01,,,,,,,Communication Services,stock,S&P 500
 MSFT|2027-01-01,waiting,MSFT,General,,2027-01-01,,,,,,,Information Technology,stock,S&P 500
 MU|2027-01-01,waiting,MU,General,,2027-01-01,,,,,,,Information Technology,stock,S&P 500
+NFLX|2027-01-01,waiting,NFLX,General,,2027-01-01,,,,,,,Communication Services,stock,S&P 500
 NVDA|2027-01-01,waiting,NVDA,General,,2027-01-01,,,,,,,Information Technology,stock,S&P 500
 PSX|2027-01-01,waiting,PSX,General,,2027-01-01,,,,,,,Energy,stock,S&P 500
+TMUS|2027-01-01,waiting,TMUS,General,,2027-01-01,,,,,,,Communication Services,stock,S&P 500
 TSLA|2027-01-01,waiting,TSLA,ESG,E,2027-01-01,,,,,,False,Consumer Discretionary,stock,S&P 500
 UBER|2027-01-01,waiting,UBER,General,,2027-01-01,,,,,,,Industrials,stock,S&P 500
+UNP|2027-01-01,waiting,UNP,ESG,S,2027-01-01,,,,,,True,Industrials,stock,S&P 500
+VLO|2027-01-01,waiting,VLO,ESG,E,2027-01-01,,,,,,True,Energy,stock,S&P 500
 V|2027-01-01,waiting,V,ESG,E,2027-01-01,,,,,,False,Financials,stock,S&P 500
 WFC|2027-01-01,waiting,WFC,General,,2027-01-01,,,,,,,Financials,stock,S&P 500
-XOM|2027-01-01,waiting,XOM,General,,2027-01-01,,,,,,,Energy,stock,S&P 500
+XOM|2027-01-01,waiting,XOM,ESG,E,2027-01-01,,,,,,True,Energy,stock,S&P 500
 AAPL|2026-12-31,consolidating,AAPL,General,,2026-12-31,,,,,,,Information Technology,stock,S&P 500
 AMAT|2026-12-31,consolidating,AMAT,General,,2026-12-31,,,,,,,Information Technology,stock,S&P 500
 AMD|2026-12-31,consolidating,AMD,General,,2026-12-31,,,,,,,Information Technology,stock,S&P 500
