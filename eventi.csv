@@ -1,7 +1,10 @@
 evento,stato,ticker,mondo,tag,giorno0,car,soglia,rumore,beta,sigma,materiale,settore,tipo,bench
 AAPL|2027-01-02,waiting,AAPL,General,,2027-01-02,,,,,,,Information Technology,stock,S&P 500
+AMD|2027-01-02,waiting,AMD,General,,2027-01-02,,,,,,,Information Technology,stock,S&P 500
 META|2027-01-02,waiting,META,General,,2027-01-02,,,,,,,Communication Services,stock,S&P 500
-AAPL|2027-01-01,waiting,AAPL,General,,2027-01-01,,,,,,,Information Technology,stock,S&P 500
+MSFT|2027-01-02,waiting,MSFT,General,,2027-01-02,,,,,,,Information Technology,stock,S&P 500
+NVDA|2027-01-02,waiting,NVDA,General,,2027-01-02,,,,,,,Information Technology,stock,S&P 500
+AAPL|2027-01-01,waiting,AAPL,ESG,E,2027-01-01,,,,,,False,Information Technology,stock,S&P 500
 AMD|2027-01-01,waiting,AMD,General,,2027-01-01,,,,,,,Information Technology,stock,S&P 500
 AMZN|2027-01-01,waiting,AMZN,General,,2027-01-01,,,,,,,Consumer Discretionary,stock,S&P 500
 AVGO|2027-01-01,waiting,AVGO,General,,2027-01-01,,,,,,,Information Technology,stock,S&P 500
@@ -9,6 +12,7 @@ AXP|2027-01-01,waiting,AXP,General,,2027-01-01,,,,,,,Financials,stock,S&P 500
 BA|2027-01-01,waiting,BA,General,,2027-01-01,,,,,,,Industrials,stock,S&P 500
 BRK-B|2027-01-01,waiting,BRK-B,General,,2027-01-01,,,,,,,Financials,stock,S&P 500
 CAT|2027-01-01,waiting,CAT,General,,2027-01-01,,,,,,,Industrials,stock,S&P 500
+CSCO|2027-01-01,waiting,CSCO,General,,2027-01-01,,,,,,,Information Technology,stock,S&P 500
 CVX|2027-01-01,waiting,CVX,ESG,E,2027-01-01,,,,,,True,Energy,stock,S&P 500
 DIS|2027-01-01,waiting,DIS,General,,2027-01-01,,,,,,,Communication Services,stock,S&P 500
 ETN|2027-01-01,waiting,ETN,General,,2027-01-01,,,,,,,Industrials,stock,S&P 500
